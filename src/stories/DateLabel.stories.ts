@@ -26,14 +26,15 @@ export const Secondary: Story = {
   args: {},
 };
 
+// these set the mocked date via the `date` parameter, which is what the addon reads
 export const Y2K: Story = {
-  args: {
+  parameters: {
     date: new Date('2000-01-01T00:00:00Z'),
   },
 };
 
 export const April14: Story = {
-  args: {
+  parameters: {
     date: new Date('1931-04-14T12:00:00Z'),
   },
 };

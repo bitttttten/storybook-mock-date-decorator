@@ -16,13 +16,13 @@
 
 ## Install
 
-### For Storybook 10.0+
+### For Storybook 10 or 11
 
 ```sh
 npm i storybook-mock-date-decorator@4 -D
 ```
 
-### For Storybook 9.0+
+### For Storybook 9
 
 ```sh
 npm i storybook-mock-date-decorator@3 -D
@@ -42,7 +42,7 @@ Once the decorator has been added to your storybook, you can configure the date 
 
 ## Usage
 
-### Storybook 10
+### Storybook 10 and 11
 
 Load the addon decorator:
 
@@ -88,6 +88,17 @@ export const Primary = {
   parameters: {
     date: new Date(2021, 1, 1),
   }
+};
+```
+
+If you'd rather wire the decorator up yourself (like in v3), the named export still works:
+
+```ts
+// .storybook/preview.ts
+import { mockDateDecorator } from "storybook-mock-date-decorator";
+
+export default {
+  decorators: [mockDateDecorator],
 };
 ```
 
@@ -172,8 +183,8 @@ WithMockedDate.parameters = {
 
 | Storybook Version | Package Version | Import Path                            | Documentation                                                                                    |
 | ----------------- | --------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| 10.0+             | `@4`            | `storybook-mock-date-decorator`        | This README                                                                                      |
-| 9.0+              | `@3`            | `storybook-mock-date-decorator`        | [v3.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v3.0.0/README.md) |
+| 10.x, 11.x        | `@4`            | `storybook-mock-date-decorator`        | This README                                                                                      |
+| 9.x               | `@3`            | `storybook-mock-date-decorator`        | [v3.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v3.0.0/README.md) |
 | 8.x               | `@2`            | `storybook-mock-date-decorator/legacy` | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
 | 6.x, 7.x          | `@2`            | `storybook-mock-date-decorator/legacy` | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
 
