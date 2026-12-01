@@ -23,9 +23,9 @@
     "mockdate": "^3.0.5"
   },
   "peerDependencies": {
-    "storybook": "^9.0.0"
+    "storybook": "^9.0.0 || ^10.0.0 || ^11.0.0-0"
   },
   "devDependencies": {
-    "storybook": ">=9.0.0-0 < 10.0.0-0"
+    "storybook": ">=9.0.0-0 <12.0.0-0"
   }
 }

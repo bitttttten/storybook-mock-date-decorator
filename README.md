@@ -16,7 +16,7 @@
 
 ## Install
 
-### For Storybook 9.0+
+### For Storybook 9, 10 or 11
 
 ```sh
 npm i storybook-mock-date-decorator@3 -D
@@ -36,7 +36,7 @@ Once the decorator has been added to your storybook, you can configure the date 
 
 ## Usage
 
-### Storybook 9
+### Storybook 9, 10 and 11
 
 ```js
 import { mockDateDecorator } from "storybook-mock-date-decorator";
@@ -124,7 +124,7 @@ WithMockedDate.parameters = {
 
 | Storybook Version | Package Version | Import Path | Documentation |
 |-------------------|-----------------|-------------|---------------|
-| 9.0+ | `@3` | `storybook-mock-date-decorator` | This README |
+| 9, 10, 11 | `@3` | `storybook-mock-date-decorator` | This README |
 | 8.x | `@2` | `storybook-mock-date-decorator/legacy` | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
 | 6.x, 7.x | `@2` | `storybook-mock-date-decorator/legacy` | [v2.x README](https://github.com/bitttttten/storybook-mock-date-decorator/blob/v2.0.6/README.md) |
 
